@@ -1,0 +1,272 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background-color: #f2f2f2;
+}
+
+.container {
+    max-width: 1000px;
+    margin: 40px auto;
+    display: grid;
+    grid-template-columns: 380px 1fr;
+    background-color: #fff;
+}
+
+.col-1 {
+    padding: 30px;
+    border-right: 1px solid #999;
+}
+
+.col-2 {
+    padding: 30px;
+}
+
+.img-usuario {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.img-usuario img {
+    width: 160px;
+    height: 160px;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+h2 {
+    margin-bottom: 10px;
+}
+
+h3 {
+    margin-bottom: 20px 0 10px;
+}
+
+h5 {
+    font-weight: normal;
+    margin-bottom: 6px;
+}
+
+h6 {
+    font-weight: normal;
+    margin-bottom: 15px;
+}
+
+p {
+    line-height: 1.5;
+    margin-bottom: 10px;
+}
+
+hr {
+    margin: 15px 0;
+    border: none;
+    border-top: 1px solid #ccc;
+}
+
+ul {
+    padding-left: 18px;
+    margin-top: 10px;
+}
+
+li {
+    margin-bottom: 6px;
+}
+
+.Contacto {
+    margin: 20px 0;
+}
+
+.nombre-empresa {
+    margin: 10px 0;
+    font-weight: bold;
+    font-size: 10px;
+}
+
+.años {
+    color: #555;
+}
+
+
+.name-contact {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 20px;
+}
+
+.Nombre h2 {
+    margin: 0;
+}
+
+.title {
+    margin-top: 6px;
+    font-weight: bold;
+    font-size: 10px;
+}
+
+.Contacto {
+    text-align: right;
+}
+
+a {
+    text-decoration: none;
+}
+
+.exp-grid {
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    margin-top: 15px;
+    gap: 40px;
+}
+
+.nombre-empresa {
+    font-weight: bold;
+    margin-bottom: 6px;
+}
+
+.cargo {
+    font-weight: bold;
+    margin-bottom: 6px;
+    margin-top: 10px;
+    font-size: 13px;
+}
+
+.años {
+    color: #555;
+    margin: 0;
+}
+
+.tareas {
+    margin: 0;
+    padding-left: 18px;
+}
+
+
+a {
+    color: black;
+}
+
+.Educación h2 {
+    margin-top: 30px;
+}
+
+.modo-1 {
+    margin-top: 10px;
+}
+
+.edu-grid {
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    margin-top: 15px;
+    gap: 40px;
+}
+
+.certificados {
+    padding-left: 18px;
+    margin-top: 10px;
+    list-style: none
+}
+
+
+
+
+
+.edu-container {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.edu-grid {
+    display: flex;
+    padding: 15px;
+    flex: 1 1 45%;
+    min-width: 300px;
+    background: #fff;
+}
+
+.edu-izq {
+    flex: 0 0 30%;
+    padding-right: 15px;
+}
+
+.edu-der {
+    flex: 1;
+}
+
+.certificados2 {
+    padding-left: 10px;
+    margin-top: 10px;
+    list-style: none;
+
+}
+
+
+@media screen and (max-width: 600px) {
+    .container {
+        grid-template-columns: 0.9fr 1.1fr;
+        width: 95%;
+        margin: 0 auto;
+        gap: 9px;
+    }
+
+    .col-1,
+    .col-2 {
+        margin-top: 10px;
+        margin-bottom: 20px;
+        padding: 2px;
+    }
+
+    .img-usuario img {
+        width: 80px;
+        height: 80px;
+    }
+
+
+    h2 {
+        font-size: 1.3rem;
+    }
+
+    h3 {
+        font-size: 1rem;
+    }
+
+    h5,
+    h6 {
+        font-size: 0.85rem;
+    }
+
+    p {
+        font-size: 0.9rem;
+        line-height: 1.4;
+    }
+
+    .exp-grid,
+    .edu-container,
+    .edu-grid {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 10px;
+    }
+
+    .edu-izq,
+    .edu-der,
+    .exp-izq,
+    .exp-der {
+        width: 100%;
+    }
+
+
+    ul {
+        padding-left: 15px;
+    }
+
+    .certificados li::before,
+    .certificados2 li::before {
+        font-size: 4px;
+    }
+}
